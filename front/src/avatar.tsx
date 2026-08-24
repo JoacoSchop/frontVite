@@ -1,12 +1,8 @@
-//import { useState } from 'react'
 import "./avatar.css";
-
-function App() {
-  // const [count, setCount] = useState(0)
-
-  return (
-    <>
-      <header className="cajaArriba">
+export default function Avatar() {
+    return (
+        <>
+         <header className="cajaArriba">
         <div className="cajaFoto">
           <img src="/foto.jpg" alt="fotoperfil" />
         </div>
@@ -27,8 +23,6 @@ function App() {
           </div>
         </div>
       </main>
-    </>
-  );
+        </>
+    );
 }
-
-export default App;
