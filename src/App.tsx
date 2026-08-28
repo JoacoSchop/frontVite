@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Avatar  from './Avatar.tsx';
+import Avatar  from './avatar.tsx';
 import Contador  from './Contador.tsx';
 function App() {
 
