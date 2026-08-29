@@ -1,7 +1,9 @@
+import { TopNav } from "./componentes/TopNav";
 export default function Avatar() {
   return (
     <>
-      <header className="w-screen h-[18vh] flex justify-evenly items-center border bg-blue-300">
+      <TopNav></TopNav>
+      <header className="w-screen h-[15vh] flex justify-evenly items-center  bg-blue-300">
         <img
           src="/foto.jpg"
           alt="fotoperfil"
@@ -13,7 +15,7 @@ export default function Avatar() {
           Estudiante en la escuela Ort Argentina, sede Belgrano
         </h2>
       </header>
-      <main className="bg-blue-200 w-screen h-[82vh] flex flex-col items-center justify-base">
+      <main className="bg-blue-200 w-screen h-[77vh] flex flex-col items-center justify-base">
         <div className="rounded-3xl border-dashed border w-50/100 h-50 mt-20 flex items-center p-10 bg-blue-300">
           <p>
             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eum fugiat
