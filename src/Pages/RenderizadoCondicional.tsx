@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { TopNav } from "./componentes/TopNav";
-import { LogInForm } from "./componentes/LogInForm";
-import { LoggedIn } from "./componentes/LoggedIn";
+import { TopNav } from "../componentes/TopNav";
+import { LogInForm } from "../componentes/LogInForm";
+import { LoggedIn } from "../componentes/LoggedIn";
 
 export default function RenderizadoCondicional() {
   const [isLogged, setIsLogged] = useState(false);

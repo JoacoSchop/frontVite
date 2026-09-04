@@ -1,9 +1,11 @@
+import { TopNav } from "../componentes/TopNav";
 import { useState } from "react";
 export default function Contador() {
   const [numero, setNumero] = useState(0);
   return (
     <>
-      <main className="bg-green-300 w-screen h-screen flex flex-col items-center justify-center">
+    <TopNav></TopNav>
+      <main className="bg-green-300 w-screen h-[92vh] flex flex-col items-center justify-center">
         <div className="border rounded-2xl p-10 bg-sky-300">
           <h1 className="text-red-600 text-2xl font-bold">Contador</h1>
           <h2 className="text-xl font-semibold">{numero}</h2>

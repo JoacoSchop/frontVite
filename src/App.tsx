@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Avatar from "./avatar.tsx";
-import Contador from "./Contador.tsx";
-import RenderizadoCondicional from "./RenderizadoCondicional.tsx";
+import Avatar from "./Pages/avatar.tsx";
+import Contador from "./Pages/Contador.tsx";
+import RenderizadoCondicional from "./Pages/RenderizadoCondicional.tsx";
 
 function App() {
   return (

@@ -1,4 +1,4 @@
-import { TopNav } from "./componentes/TopNav";
+import { TopNav } from "../componentes/TopNav";
 export default function Avatar() {
   return (
     <>
